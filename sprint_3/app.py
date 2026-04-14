@@ -296,7 +296,7 @@ def load_model():
 
         # ── Set model path ──
         # Change this to your actual model file path
-        MODEL_DIR = r"C:\Users\ASUS\Desktop\Suparna\project\gui"
+        MODEL_DIR = r"C:\Users\ASUS\Desktop\Suparna\project\gui\alzheimers-mri-classification"
 
         # Try multiple possible file names
         possible_files = [
@@ -600,7 +600,7 @@ def render_topbar():
     st.markdown("""
     <div class="topbar">
         <div class="topbar-logo"><span class="icon">🧠</span>NeuroScan AI</div>
-        <span class="topbar-tag">OASIS-1 · DenseNet + Transformer · v2.0</span>
+        <span class="topbar-tag">OASIS · DenseNet + Transformer · v2.0</span>
     </div>
     """, unsafe_allow_html=True)
 
@@ -626,7 +626,7 @@ def page_home():
             <div class="card-sub">DenseNet backbone · multi-head attention</div></div>
         <div class="info-card"><div class="card-icon">🗄️</div>
             <div class="card-label">Dataset</div>
-            <div class="card-value">OASIS-1</div>
+            <div class="card-value">OASIS</div>
             <div class="card-sub">86K+ augmented MRI images</div></div>
         <div class="info-card"><div class="card-icon">🎯</div>
             <div class="card-label">Accuracy</div>
